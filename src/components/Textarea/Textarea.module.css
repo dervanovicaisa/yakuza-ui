@@ -1,0 +1,17 @@
+.root {
+  box-sizing: border-box;
+  min-height: calc(var(--yk-height-md) * 2);
+  width: 100%;
+  padding: var(--yk-space-3);
+  border: 1px solid hsl(var(--input));
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: hsl(var(--foreground));
+  font: 400 14px/20px var(--yk-font-sans);
+  resize: vertical;
+  transition: border-color var(--yk-duration-fast) ease, box-shadow var(--yk-duration-fast) ease;
+}
+.root::placeholder { color: hsl(var(--muted-foreground)); }
+.root:focus-visible { border-color: hsl(var(--ring)); box-shadow: 0 0 0 2px hsl(var(--background)), 0 0 0 4px hsl(var(--ring)); }
+.root:disabled { cursor: not-allowed; opacity: 0.5; }
+.error { border-color: hsl(var(--destructive)); }

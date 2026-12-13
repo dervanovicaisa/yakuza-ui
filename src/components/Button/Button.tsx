@@ -1,4 +1,5 @@
 import { forwardRef, type ButtonHTMLAttributes, type ReactNode } from "react";
+import { Slot } from "@radix-ui/react-slot";
 import clsx from "clsx";
 import styles from "./Button.module.css";
 
@@ -31,6 +32,8 @@ export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   className?: string;
   /** @deprecated Use children instead. */
   label?: ReactNode;
+  /** Render the button styles on a child element such as a link. */
+  asChild?: boolean;
 }
 
 const variantClasses: Record<ButtonVariant, string> = {
@@ -61,15 +64,17 @@ const Button = forwardRef<HTMLButtonElement, ButtonProps>(function Button(
     label,
     disabled,
     type = "button",
+    asChild = false,
     ...rest
   },
   ref
 ) {
+  const Comp = asChild ? Slot : "button";
   return (
-    <button
+    <Comp
       {...rest}
       ref={ref}
-      type={type}
+      type={asChild ? undefined : type}
       className={clsx(
         styles.root,
         variantClasses[variant],
@@ -92,7 +97,7 @@ const Button = forwardRef<HTMLButtonElement, ButtonProps>(function Button(
           {endIcon}
         </span>
       )}
-    </button>
+    </Comp>
   );
 });
 

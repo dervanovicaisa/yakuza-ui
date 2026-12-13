@@ -1,0 +1,6 @@
+.root { width: 36px; height: 20px; border: 1px solid hsl(var(--input)); border-radius: 9999px; background: hsl(var(--secondary)); transition: background var(--yk-duration-fast) ease; }
+.root[data-state="checked"] { border-color: hsl(var(--primary)); background: hsl(var(--primary)); }
+.root:focus-visible { box-shadow: 0 0 0 2px hsl(var(--background)), 0 0 0 4px hsl(var(--ring)); }
+.root:disabled { cursor: not-allowed; opacity: 0.5; }
+.thumb { display: block; width: 16px; height: 16px; border-radius: 50%; background: hsl(var(--background)); transform: translateX(1px); transition: transform var(--yk-duration-fast) var(--yk-ease-standard); }
+.thumb[data-state="checked"] { transform: translateX(17px); }

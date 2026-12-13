@@ -7,6 +7,26 @@ CSS Modules.
 
 - `Button`
 - `Input`
+- `Textarea`
+- `Label`
+- `Checkbox`
+- `RadioGroup`
+- `Switch`
+- `Select`
+- `Badge`
+- `Card`
+- `Separator`
+- `Skeleton`
+- `Spinner`
+- `Avatar`
+- `Alert`
+
+## Dependencies
+
+- React and React DOM are peer dependencies.
+- Radix UI primitives provide keyboard and accessibility behavior for Label,
+  Checkbox, Radio Group, Switch, Select, Separator, Avatar, and Slot.
+- `clsx` provides the shared `cn` class-name helper.
 
 ## Installation
 
@@ -53,6 +73,24 @@ To copy the tokens into an app's `globals.css`, use the `:root` light variables
 and `.dark` variables from `src/styles/tokens.css`. The variables use shadcn's
 HSL format: values omit `hsl()` and component CSS applies it with `hsl(...)`.
 
+Use the theme helpers or add this small head script to avoid a theme flash:
+
+```html
+<script>
+  (() => {
+    const saved = localStorage.getItem("yk-theme");
+    const theme =
+      saved === "light" || saved === "dark"
+        ? saved
+        : matchMedia("(prefers-color-scheme: dark)").matches
+          ? "dark"
+          : "light";
+    document.documentElement.classList.toggle("dark", theme === "dark");
+    document.documentElement.dataset.theme = theme;
+  })();
+</script>
+```
+
 ## Brand assets
 
 The package repository includes dark and light wordmarks plus a square mark:
@@ -94,6 +132,18 @@ The live Storybook is published from the repository's GitHub Pages workflow.
   `endIcon`.
 - `Input` supports labels, helper text, error states, icons, textarea mode,
   controlled values, and native input attributes.
+- `Textarea` supports native textarea attributes and an `error` state.
+- `Checkbox`, `Switch`, and `RadioGroup` support Radix controlled and
+  uncontrolled values.
+- `Select` provides composable trigger, content, item, label, and separator
+  parts.
+- `Card` provides header, title, description, content, and footer parts.
+- `Alert` provides default and destructive status roles.
+
+## Roadmap
+
+Level 2 overlay and feedback components and Level 3 data/navigation components
+are planned for later releases.
 
 ## License
 

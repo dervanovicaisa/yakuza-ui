@@ -38,3 +38,14 @@
 - Push `main` and enable GitHub Pages for the repository.
 - Publish `yakuza-ui` with the owner-controlled npm account.
 - Verify the live Pages URL and npm installation in external projects.
+
+## Phase 4b: Level 1
+
+- Added Textarea, Label, Checkbox, RadioGroup, Switch, Select, Badge, Card,
+  Separator, Skeleton, Spinner, Avatar, and Alert.
+- Added Radix UI primitives, shared `cn` and theme helpers, z-index tokens,
+  and reduced-motion base styles.
+- Level 1 verification passed: 14 Vitest tests, a11y smoke coverage, library
+  build, Storybook build, npm pack, and clean React smoke installation.
+- Tarball size: 100.3 kB; unpacked size: 342.9 kB.
+- Production npm audit: 0 vulnerabilities.

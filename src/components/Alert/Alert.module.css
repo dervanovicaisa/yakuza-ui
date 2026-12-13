@@ -1,0 +1,4 @@
+.root { display: grid; gap: var(--yk-space-1); border: 1px solid hsl(var(--border)); border-radius: var(--radius-md); padding: var(--yk-space-4); color: hsl(var(--foreground)); }
+.destructive { border-color: hsl(var(--destructive)); }
+.title { margin: 0; font: 500 14px/1.4 var(--yk-font-sans); }
+.description { margin: 0; color: hsl(var(--muted-foreground)); font: 400 14px/1.5 var(--yk-font-sans); }

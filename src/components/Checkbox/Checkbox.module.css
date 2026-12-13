@@ -1,0 +1,5 @@
+.root { display: inline-grid; width: 18px; height: 18px; place-items: center; border: 1px solid hsl(var(--input)); border-radius: var(--radius-sm); background: transparent; color: hsl(var(--primary-foreground)); }
+.root[data-state="checked"] { border-color: hsl(var(--primary)); background: hsl(var(--primary)); }
+.root:focus-visible { box-shadow: 0 0 0 2px hsl(var(--background)), 0 0 0 4px hsl(var(--ring)); }
+.root:disabled { cursor: not-allowed; opacity: 0.5; }
+.indicator { display: grid; place-items: center; font-size: 12px; line-height: 1; }

@@ -33,6 +33,13 @@
   --yk-height-md: 36px;
   --yk-height-lg: 40px;
   --yk-shadow-sm: 0 1px 2px hsl(0 0% 0% / 0.18);
+  --yk-z-dropdown: 1000;
+  --yk-z-popover: 1100;
+  --yk-z-dialog: 1200;
+  --yk-z-toast: 1300;
+  --yk-duration-fast: 150ms;
+  --yk-duration-normal: 200ms;
+  --yk-ease-standard: cubic-bezier(0.2, 0, 0, 1);
 }
 
 :root,

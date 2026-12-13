@@ -1,0 +1,2 @@
+.root { border-radius: var(--radius-md); background: hsl(var(--muted)); animation: pulse var(--yk-duration-normal) var(--yk-ease-standard) infinite alternate; }
+@keyframes pulse { from { opacity: 0.55; } to { opacity: 1; } }

@@ -1,0 +1,5 @@
+.root { display: inline-block; flex: 0 0 auto; border: 2px solid hsl(var(--muted-foreground)); border-right-color: transparent; border-radius: 50%; animation: spin 800ms linear infinite; }
+.sm { width: 14px; height: 14px; }
+.md { width: 18px; height: 18px; }
+.lg { width: 24px; height: 24px; }
+@keyframes spin { to { transform: rotate(360deg); } }
