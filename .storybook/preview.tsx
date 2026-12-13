@@ -36,6 +36,7 @@ const preview: Preview = {
             background: "hsl(var(--background))",
             color: "hsl(var(--foreground))",
             fontFamily: "var(--yk-font-sans)",
+            boxSizing: "border-box",
           }}
         >
           <Story />

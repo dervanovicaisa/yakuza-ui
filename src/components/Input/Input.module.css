@@ -51,7 +51,6 @@
 }
 
 .control:focus-visible {
-  border-color: hsl(var(--ring));
   box-shadow:
     0 0 0 2px hsl(var(--background)),
     0 0 0 4px hsl(var(--ring));
