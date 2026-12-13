@@ -30,7 +30,7 @@
 - GitHub Pages deployment occurs after the repository is pushed.
 - NPM publication has not been performed.
 - The repository's package name is `yakuza-ui` at version `0.1.0`.
-- `asChild` composition is not implemented.
+- Overlay components and Level 2/3 data components remain roadmap items.
 - Storybook dependencies may introduce development-only audit warnings.
 
 ## Open items
@@ -49,3 +49,16 @@
   build, Storybook build, npm pack, and clean React smoke installation.
 - Tarball size: 100.3 kB; unpacked size: 342.9 kB.
 - Production npm audit: 0 vulnerabilities.
+
+## Phase 6b: Reference application
+
+- Added `examples/dashboard`, a Vite + React + TypeScript Night desk
+  application that imports only the public `yakuza-ui` package.
+- Added Sign in, Dashboard, Projects, and Settings screens using Level 1
+  components and local mock data.
+- Added workspace scripts, CI example build, Storybook example stories,
+  GitHub Pages deployment of the dashboard, and dark/light screenshots.
+- The example has a 309 kB production JavaScript bundle and excludes axe-core
+  from the production build.
+- Tarball smoke testing and the clean React example build remain mandatory
+  release checks.

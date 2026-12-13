@@ -4,6 +4,9 @@
   "private": false,
   "description": "A React UI component library",
   "type": "module",
+  "workspaces": [
+    "examples/*"
+  ],
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
   "types": "./dist/types/index.d.ts",
@@ -49,7 +52,9 @@
     "check": "npm run lint && npm test && npm run build",
     "prepublishOnly": "npm run lint && npm test && npm run build",
     "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build"
+    "build-storybook": "storybook build",
+    "example:dev": "npm run dev --workspace yakuza-ui-dashboard",
+    "example:build": "npm run build --workspace yakuza-ui-dashboard"
   },
   "peerDependencies": {
     "react": ">=17",

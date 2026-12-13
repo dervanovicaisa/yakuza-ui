@@ -1,5 +1,20 @@
 # Yakuza UI
 
+## Live demo
+
+Open the [Night desk dashboard](https://dervanovicaisa.github.io/yakuza-ui/examples/dashboard/)
+or browse the [Storybook](https://dervanovicaisa.github.io/yakuza-ui/).
+
+## Dashboard screenshots
+
+Dark desktop:
+
+![Night desk dark dashboard](./assets/screenshots/dashboard-dark-desktop.png)
+
+Light desktop:
+
+![Night desk light dashboard](./assets/screenshots/dashboard-light-desktop.png)
+
 Yakuza UI is a lightweight React component library built with TypeScript and
 CSS Modules.
 
