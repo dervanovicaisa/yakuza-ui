@@ -32,7 +32,7 @@
   min-width: 0;
   height: var(--yk-height-md);
   padding: 0 var(--yk-space-3);
-  border: 1px solid hsl(var(--input));
+  border: 1px solid hsl(var(--border));
   border-radius: var(--radius-md);
   background-color: transparent;
   color: hsl(var(--foreground));

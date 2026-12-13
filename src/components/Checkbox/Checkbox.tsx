@@ -10,7 +10,20 @@ const Checkbox = forwardRef<HTMLButtonElement, CheckboxProps>(
     return (
       <CheckboxPrimitive.Root ref={ref} className={cn(styles.root, className)} {...props}>
         <CheckboxPrimitive.Indicator className={styles.indicator}>
-          <span aria-hidden="true">✓</span>
+          <svg
+            className={styles.checkMark}
+            viewBox="0 0 16 16"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M3.5 8.2 6.7 11.4 12.5 4.8"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+          </svg>
         </CheckboxPrimitive.Indicator>
       </CheckboxPrimitive.Root>
     );

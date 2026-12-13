@@ -1,0 +1,109 @@
+.canvas {
+  width: min(620px, calc(100vw - 64px));
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--yk-space-4);
+}
+
+.heading {
+  display: grid;
+  gap: var(--yk-space-1);
+}
+
+.title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+}
+
+.description {
+  margin: 0;
+  color: hsl(var(--muted-foreground));
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.avatarRow {
+  display: flex;
+  align-items: center;
+  gap: var(--yk-space-3);
+}
+
+.form {
+  display: grid;
+  gap: var(--yk-space-5);
+}
+
+.fieldGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--yk-space-4);
+}
+
+.field {
+  display: grid;
+  min-width: 0;
+  gap: var(--yk-space-2);
+}
+
+.choiceRow,
+.settingRow,
+.footer,
+.radioRow {
+  display: flex;
+  align-items: center;
+}
+
+.choiceRow,
+.radioRow {
+  min-height: 24px;
+  gap: var(--yk-space-2);
+}
+
+.settingRow {
+  justify-content: space-between;
+  gap: var(--yk-space-4);
+  min-height: 44px;
+}
+
+.settingCopy {
+  display: grid;
+  gap: 2px;
+}
+
+.settingTitle {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.settingDescription {
+  color: hsl(var(--muted-foreground));
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.footer {
+  justify-content: flex-end;
+  gap: var(--yk-space-2);
+}
+
+@media (max-width: 560px) {
+  .canvas {
+    width: calc(100vw - 32px);
+  }
+
+  .fieldGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .header {
+    align-items: flex-start;
+  }
+}

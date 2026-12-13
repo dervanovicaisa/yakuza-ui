@@ -1,4 +1,4 @@
-.trigger { display: inline-flex; height: var(--yk-height-md); min-width: 180px; align-items: center; justify-content: space-between; gap: var(--yk-space-2); padding: 0 var(--yk-space-3); border: 1px solid hsl(var(--input)); border-radius: var(--radius-md); background: transparent; color: hsl(var(--foreground)); font: 400 14px/20px var(--yk-font-sans); }
+.trigger { display: inline-flex; height: var(--yk-height-md); min-width: 180px; width: 100%; align-items: center; justify-content: space-between; gap: var(--yk-space-2); padding: 0 var(--yk-space-3); border: 1px solid hsl(var(--border)); border-radius: var(--radius-md); background: transparent; color: hsl(var(--foreground)); font: 400 14px/20px var(--yk-font-sans); }
 .trigger:focus-visible { border-color: hsl(var(--ring)); box-shadow: 0 0 0 2px hsl(var(--background)), 0 0 0 4px hsl(var(--ring)); }
 .trigger:disabled { cursor: not-allowed; opacity: 0.5; }
 .icon { color: hsl(var(--muted-foreground)); }

@@ -27,8 +27,9 @@ const preview: Preview = {
         <div
           className={theme}
           style={{
+            width: "100%",
             minWidth: "320px",
-            minHeight: "220px",
+            minHeight: "320px",
             display: "grid",
             placeItems: "center",
             padding: "32px",

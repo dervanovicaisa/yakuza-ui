@@ -3,7 +3,7 @@
   min-height: calc(var(--yk-height-md) * 2);
   width: 100%;
   padding: var(--yk-space-3);
-  border: 1px solid hsl(var(--input));
+  border: 1px solid hsl(var(--border));
   border-radius: var(--radius-md);
   background: transparent;
   color: hsl(var(--foreground));
