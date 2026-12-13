@@ -7,8 +7,6 @@ CSS Modules.
 
 - `Button`
 - `Input`
-- `Badge`
-- `Card`
 
 ## Installation
 
@@ -22,23 +20,58 @@ Import the package styles and the components you need:
 
 ```tsx
 import "yakuza-ui/styles.css";
-import { Badge, Button, Card, Input } from "yakuza-ui";
+import { Button, Input } from "yakuza-ui";
 
 export function Example() {
   return (
-    <Card title="Account" description="Update your profile">
+    <div>
       <Input label="Name" placeholder="Enter your name" fullWidth />
-      <Badge variant="gold">Premium</Badge>
       <Button variant="default" type="button">
         Save
       </Button>
-    </Card>
+    </div>
   );
 }
 ```
 
 The package entry point also imports the design tokens. Individual component
 CSS is bundled in `styles.css`.
+
+## Theming
+
+Dark mode is the recommended default. Add the `dark` class to your root element,
+or use `data-theme="dark"`:
+
+```html
+<html class="dark">
+```
+
+To copy the tokens into an app's `globals.css`, use the `:root` light variables
+and `.dark` variables from `src/styles/tokens.css`. The variables use shadcn's
+HSL format: values omit `hsl()` and component CSS applies it with `hsl(...)`.
+
+## Brand assets
+
+The package repository includes dark and light wordmarks plus a square mark:
+
+- `public/logo.svg`
+- `public/logo-light.svg`
+- `public/logo-mark.svg`
+- `public/logo-mark-light.svg`
+- `public/favicon.svg`
+
+## Contrast
+
+The primary and muted foreground pairs were checked in both themes:
+
+| Pair | Contrast |
+| --- | --- |
+| Light `primary` / `primary-foreground` | 6.27:1 |
+| Light `muted-foreground` / `card` | 4.86:1 |
+| Dark `primary` / `primary-foreground` | 5.64:1 |
+| Dark `muted-foreground` / `card` | 7.40:1 |
+| Dark `primary-text` / `background` | 5.22:1 |
+| Dark `primary-text` / `card` | 4.98:1 |
 
 ## Development
 
@@ -56,8 +89,6 @@ npm run build
   `endIcon`.
 - `Input` supports labels, helper text, error states, icons, textarea mode,
   controlled values, and native input attributes.
-- `Badge` supports `default`, `secondary`, `outline`, and `gold` variants.
-- `Card` supports optional `title`, `description`, and arbitrary children.
 
 ## License
 

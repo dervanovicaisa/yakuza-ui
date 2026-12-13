@@ -18,3 +18,25 @@ reusable component library.
 
 The owner has confirmed that the design was created in-house and may be
 redistributed as a public library.
+
+## Phase 1 findings
+
+- The public API is limited to `Button` and `Input`. `Badge` and `Card` are
+  intentionally outside the current scope and are not exported.
+- Components use TypeScript, CSS Modules, forwarded refs, and native HTML
+  attributes. The package entry point imports shared CSS tokens.
+- `Button.label` is retained as a deprecated compatibility prop; `children`
+  is the preferred API.
+- `Input.multiline` selects a textarea and uses `rows` with a default of 4.
+- The previous generic SCSS selectors and CRA branding have been removed.
+- Remaining work: complete Storybook stories, package smoke testing, and
+  contributor documentation.
+
+## Breaking API migration
+
+| Previous API | Current API |
+| --- | --- |
+| SCSS class names | CSS Modules and public `variant`, `size`, `error`, and layout props |
+| JavaScript `Button` props | Typed `ButtonProps` with native button attributes |
+| JavaScript `Input` props | Typed `InputProps` with native input or textarea attributes |
+| `label` as the only Button content | `children`; `label` remains deprecated |
