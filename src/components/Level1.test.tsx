@@ -1,11 +1,12 @@
-import { render, screen } from "@testing-library/react";
+import { cleanup, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import "@testing-library/jest-dom/vitest";
 import { axe, toHaveNoViolations } from "jest-axe";
 import { createRef } from "react";
-import { describe, expect as vitestExpect, expect, it, vi } from "vitest";
+import { afterEach, describe, expect as vitestExpect, expect, it, vi } from "vitest";
 
 vitestExpect.extend(toHaveNoViolations);
+afterEach(cleanup);
 
 import { Alert, AlertDescription, AlertTitle } from "./Alert";
 import Badge from "./Badge/Badge";
@@ -14,6 +15,7 @@ import { Label } from "./Label";
 import { RadioGroup, RadioGroupItem } from "./RadioGroup";
 import { Switch } from "./Switch";
 import Textarea from "./Textarea/Textarea";
+
 
 describe("Level 1 primitives", () => {
   it("renders a labeled checkbox and toggles it", async () => {
@@ -62,5 +64,23 @@ describe("Level 1 primitives", () => {
       </>
     );
     expect(await axe(container)).toHaveNoViolations();
+  });
+
+  it("uses status and alert roles for appropriate variants", () => {
+    const { rerender } = render(
+      <Alert>
+        <AlertTitle>Scheduled</AlertTitle>
+        <AlertDescription>The update is planned.</AlertDescription>
+      </Alert>
+    );
+    expect(screen.getByRole("status")).toBeInTheDocument();
+
+    rerender(
+      <Alert variant="warning">
+        <AlertTitle>Session expires soon</AlertTitle>
+        <AlertDescription>Save your work.</AlertDescription>
+      </Alert>
+    );
+    expect(screen.getByRole("alert")).toBeInTheDocument();
   });
 });

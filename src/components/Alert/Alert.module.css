@@ -1,4 +1,19 @@
-.root { display: grid; gap: var(--yk-space-1); border: 1px solid hsl(var(--border)); border-radius: var(--radius-md); padding: var(--yk-space-4); color: hsl(var(--foreground)); }
-.destructive { border-color: hsl(var(--destructive)); }
-.title { margin: 0; font: 500 14px/1.4 var(--yk-font-sans); }
-.description { margin: 0; color: hsl(var(--muted-foreground)); font: 400 14px/1.5 var(--yk-font-sans); }
+.root {
+  display: grid;
+  gap: 2px;
+  border: 0;
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  background: hsl(var(--muted) / 0.72);
+  color: hsl(var(--foreground));
+}
+.title { margin: 0; font: 500 13px/1.35 var(--yk-font-sans); }
+.description { margin: 0; color: hsl(var(--muted-foreground)); font: 400 12px/1.45 var(--yk-font-sans); }
+.info { background: hsl(var(--info) / 0.10); }
+.success { background: hsl(var(--success) / 0.12); }
+.warning { background: hsl(var(--gold) / 0.12); }
+.destructive { background: hsl(var(--destructive) / 0.14); }
+.info .title { color: hsl(var(--info)); }
+.success .title { color: hsl(var(--success)); }
+.warning .title { color: hsl(var(--gold)); }
+.destructive .title { color: hsl(var(--destructive)); }

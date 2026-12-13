@@ -1,4 +1,4 @@
-.root { display: inline-flex; min-height: 20px; align-items: center; border: 1px solid transparent; border-radius: 9999px; padding: 2px var(--yk-space-2); font: 500 12px/1 var(--yk-font-sans); white-space: nowrap; }
+.root { display: inline-flex; min-height: 20px; align-items: center; border: 1px solid transparent; border-radius: var(--radius-sm); padding: 2px var(--yk-space-2); font: 500 12px/1 var(--yk-font-sans); white-space: nowrap; }
 .default { background: hsl(var(--primary)); color: hsl(var(--primary-foreground)); }
 .secondary { background: hsl(var(--secondary)); color: hsl(var(--secondary-foreground)); }
 .outline { border-color: hsl(var(--border)); color: hsl(var(--foreground)); }

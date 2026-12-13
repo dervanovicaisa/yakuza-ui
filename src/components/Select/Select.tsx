@@ -19,7 +19,17 @@ export const SelectTrigger = forwardRef<HTMLButtonElement, SelectTriggerProps>(
     return (
       <SelectPrimitive.Trigger ref={ref} className={cn(styles.trigger, className)} {...props}>
         {children}
-        <SelectPrimitive.Icon className={styles.icon} aria-hidden="true">⌄</SelectPrimitive.Icon>
+        <SelectPrimitive.Icon className={styles.icon} aria-hidden="true">
+          <svg viewBox="0 0 16 16" fill="none">
+            <path
+              d="m4 6 4 4 4-4"
+              stroke="currentColor"
+              strokeWidth="1.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+          </svg>
+        </SelectPrimitive.Icon>
       </SelectPrimitive.Trigger>
     );
   }
