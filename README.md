@@ -82,7 +82,11 @@ npm run dev
 npm test
 npm run typecheck
 npm run build
+npm run storybook
+npm run build-storybook
 ```
+
+The live Storybook is published from the repository's GitHub Pages workflow.
 
 ## API notes
 
