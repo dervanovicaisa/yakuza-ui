@@ -12,6 +12,6 @@
   transition: border-color var(--yk-duration-fast) ease, box-shadow var(--yk-duration-fast) ease;
 }
 .root::placeholder { color: hsl(var(--muted-foreground)); }
-.root:focus-visible { box-shadow: 0 0 0 2px hsl(var(--background)), 0 0 0 4px hsl(var(--ring)); }
+.root:focus-visible { outline: none; box-shadow: 0 0 0 1px hsl(var(--background)), 0 0 0 2px hsl(var(--ring)); }
 .root:disabled { cursor: not-allowed; opacity: 0.5; }
 .error { border-color: hsl(var(--destructive)); }

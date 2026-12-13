@@ -1,6 +1,6 @@
-.root { display: inline-grid; width: 18px; height: 18px; flex: 0 0 auto; place-items: center; border: 1px solid hsl(var(--border)); border-radius: var(--radius-sm); background: transparent; color: hsl(var(--primary-foreground)); line-height: 1; }
+.root { box-sizing: border-box; display: inline-grid; width: 16px; height: 16px; flex: 0 0 16px; place-items: center; border: 1px solid hsl(var(--border)); border-radius: 4px; background: transparent; color: hsl(var(--primary-foreground)); line-height: 1; }
 .root[data-state="checked"] { border-color: hsl(var(--primary)); background: hsl(var(--primary)); }
-.root:focus-visible { box-shadow: 0 0 0 2px hsl(var(--background)), 0 0 0 4px hsl(var(--ring)); }
+.root:focus-visible { outline: none; box-shadow: 0 0 0 1px hsl(var(--background)), 0 0 0 2px hsl(var(--ring)); }
 .root:disabled { cursor: not-allowed; opacity: 0.5; }
-.indicator { display: grid; width: 100%; height: 100%; place-items: center; }
-.checkMark { width: 12px; height: 12px; display: block; }
+.indicator { display: grid; width: 14px; height: 14px; place-items: center; line-height: 0; }
+.checkMark { width: 10px; height: 10px; display: block; }
