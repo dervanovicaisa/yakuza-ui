@@ -1,0 +1,33 @@
+.root {
+  padding: var(--yk-space-5);
+  border: 1px solid hsl(var(--border));
+  border-radius: var(--radius-card);
+  background-color: hsl(var(--card));
+  color: hsl(var(--card-foreground));
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--yk-space-2);
+  margin-bottom: var(--yk-space-4);
+}
+
+.title {
+  margin: 0;
+  font-family: var(--yk-font-sans);
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1.4;
+}
+
+.description {
+  margin: 0;
+  color: hsl(var(--muted-foreground));
+  font-family: var(--yk-font-sans);
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  line-height: 1.5;
+}

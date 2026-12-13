@@ -112,3 +112,25 @@
   justify-content: center;
   line-height: 1;
 }
+
+.spinner {
+  width: var(--yk-space-4);
+  height: var(--yk-space-4);
+  flex: 0 0 auto;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: spin 800ms linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spinner {
+    animation: none;
+  }
+}

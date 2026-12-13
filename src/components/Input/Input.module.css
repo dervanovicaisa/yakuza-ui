@@ -7,6 +7,13 @@
   font-family: var(--yk-font-sans);
 }
 
+.label {
+  color: hsl(var(--foreground));
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
 .controlWrap {
   position: relative;
   width: 100%;
@@ -122,6 +129,7 @@
 }
 
 .helperText {
+  margin: 0;
   color: hsl(var(--muted-foreground));
   font-size: 12px;
   font-weight: 400;
