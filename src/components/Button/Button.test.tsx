@@ -54,4 +54,16 @@ describe("Button", () => {
     expect(screen.getByText("+")).toBeInTheDocument();
     expect(screen.getByText("→")).toBeInTheDocument();
   });
+
+  it("honors native disabled and type props", () => {
+    render(
+      <Button type="submit" disabled>
+        Submit
+      </Button>
+    );
+
+    const button = screen.getByRole("button", { name: "Submit" });
+    expect(button).toBeDisabled();
+    expect(button).toHaveAttribute("type", "submit");
+  });
 });

@@ -39,4 +39,17 @@ describe("Input", () => {
     expect(screen.getByRole("textbox", { name: "Message" })).toHaveAttribute("rows", "5");
     expect(ref.current).toBeInstanceOf(HTMLTextAreaElement);
   });
+
+  it("combines external and generated description ids", () => {
+    render(
+      <Input
+        label="Username"
+        helperText="Choose a unique name"
+        aria-describedby="external-description"
+      />
+    );
+
+    const input = screen.getByRole("textbox", { name: "Username" });
+    expect(input.getAttribute("aria-describedby")).toContain("external-description");
+  });
 });
