@@ -1,4 +1,18 @@
-import "../style/button.scss";
+import type { ReactNode } from "react";
+import "../../style/button.scss";
+
+export interface ButtonProps {
+  className?: string;
+  variant?: string;
+  disableShadow?: boolean;
+  disabled?: boolean;
+  startIcon?: ReactNode;
+  endIcon?: ReactNode;
+  size?: string;
+  color?: string;
+  label?: ReactNode;
+}
+
 function Button({
   className,
   variant,
@@ -9,7 +23,7 @@ function Button({
   size,
   color,
   label,
-}) {
+}: ButtonProps) {
   let classList = " ";
 
   if (className !== undefined) {
@@ -37,6 +51,7 @@ function Button({
   } else {
     classList += " ";
   }
+
   return (
     <button className={`btn text-label ${classList}`} disabled={disabled}>
       {startIcon !== undefined ? (

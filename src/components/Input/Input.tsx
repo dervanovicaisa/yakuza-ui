@@ -1,3 +1,19 @@
+import type { ReactNode } from "react";
+import "../../style/input.scss";
+
+export interface InputProps {
+  error?: boolean;
+  disabled?: boolean;
+  helperText?: ReactNode;
+  startIcon?: ReactNode;
+  endIcon?: ReactNode;
+  value?: string | number;
+  size?: string;
+  fullwidth?: boolean;
+  multline?: boolean;
+  row?: number | string;
+}
+
 function Input({
   error,
   disabled,
@@ -9,7 +25,7 @@ function Input({
   fullwidth,
   multline,
   row,
-}) {
+}: InputProps) {
   let classes = "";
   if (error !== undefined) {
     classes += " error";
@@ -33,15 +49,16 @@ function Input({
     classes += " fullwidth";
   }
   if (multline !== undefined) {
-    classes += multline;
+    classes += " multline";
   }
   if (row !== undefined) {
     classes += row;
   }
+
   return (
     <div className="styled-div">
       {row && multline ? (
-        <textarea row={row} placeholder="Placeholder" />
+        <textarea rows={Number(row)} placeholder="Placeholder" />
       ) : (
         <input
           placeholder="Placeholder"
