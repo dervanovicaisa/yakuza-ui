@@ -1,0 +1,25 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+
+<Meta title="Docs/Getting started" />
+
+# Getting started
+
+Install the package and add the component styles:
+
+```bash
+npm install yakuza-ui
+```
+
+```tsx
+import "yakuza-ui/styles.css";
+import { Button, Input } from "yakuza-ui";
+
+export function Form() {
+  return (
+    <>
+      <Input label="Name" placeholder="Enter your name" />
+      <Button type="submit">Continue</Button>
+    </>
+  );
+}
+```

@@ -1,0 +1,21 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+
+<Meta title="Docs/Design tokens" />
+
+# Design tokens
+
+Yakuza UI uses CSS custom properties. Colors use shadcn-style HSL values
+without the `hsl()` wrapper.
+
+```css
+:root {
+  --primary: 356 68% 42%;
+  --radius: 0.5rem;
+}
+```
+
+Component CSS applies the wrapper when needed:
+
+```css
+background-color: hsl(var(--primary));
+```

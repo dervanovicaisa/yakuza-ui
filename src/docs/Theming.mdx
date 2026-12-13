@@ -1,0 +1,26 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+
+<Meta title="Docs/Theming" />
+
+# Theming
+
+Dark mode is the recommended default. Apply the `dark` class or
+`data-theme="dark"` to the page root.
+
+```html
+<html class="dark">
+```
+
+For light mode, remove `dark` and use `:root` or `.light`.
+
+Change the primary token in your application stylesheet:
+
+```css
+:root {
+  --primary: 356 68% 42%;
+}
+
+.dark {
+  --primary: 356 68% 45%;
+}
+```

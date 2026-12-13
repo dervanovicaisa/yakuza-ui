@@ -1,0 +1,47 @@
+import type { Preview } from "@storybook/react-vite";
+import "../src/styles/tokens.css";
+
+const preview: Preview = {
+  parameters: {
+    layout: "centered",
+    controls: {
+      expanded: true,
+    },
+  },
+  globalTypes: {
+    theme: {
+      name: "Theme",
+      description: "Yakuza UI theme",
+      defaultValue: "dark",
+      toolbar: {
+        icon: "circlehollow",
+        items: ["dark", "light"],
+        dynamicTitle: true,
+      },
+    },
+  },
+  decorators: [
+    (Story, context) => {
+      const theme = context.globals.theme ?? "dark";
+      return (
+        <div
+          className={theme}
+          style={{
+            minWidth: "320px",
+            minHeight: "220px",
+            display: "grid",
+            placeItems: "center",
+            padding: "32px",
+            background: "hsl(var(--background))",
+            color: "hsl(var(--foreground))",
+            fontFamily: "var(--yk-font-sans)",
+          }}
+        >
+          <Story />
+        </div>
+      );
+    },
+  ],
+};
+
+export default preview;
