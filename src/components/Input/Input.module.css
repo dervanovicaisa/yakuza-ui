@@ -139,5 +139,5 @@
 }
 
 .helperTextError {
-  color: hsl(var(--destructive-text));
+  color: hsl(var(--destructive));
 }

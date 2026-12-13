@@ -70,8 +70,6 @@ The primary and muted foreground pairs were checked in both themes:
 | Light `muted-foreground` / `card` | 4.86:1 |
 | Dark `primary` / `primary-foreground` | 5.64:1 |
 | Dark `muted-foreground` / `card` | 7.40:1 |
-| Dark `primary-text` / `background` | 5.22:1 |
-| Dark `primary-text` / `card` | 4.98:1 |
 
 ## Development
 

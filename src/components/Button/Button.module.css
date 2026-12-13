@@ -93,7 +93,7 @@
   min-width: 0;
   padding: 0;
   background-color: transparent;
-  color: hsl(var(--primary-text));
+  color: hsl(var(--primary));
   text-underline-offset: 4px;
 }
 
