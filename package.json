@@ -16,7 +16,8 @@
     "./styles.css": "./dist/styles.css"
   },
   "files": [
-    "dist"
+    "dist",
+    "public/*.svg"
   ],
   "sideEffects": [
     "*.css"

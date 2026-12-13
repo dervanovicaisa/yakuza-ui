@@ -37,6 +37,9 @@ export function Example() {
 The package entry point also imports the design tokens. Individual component
 CSS is bundled in `styles.css`.
 
+SVG brand assets are included in the package under `public/` for repository and
+product usage.
+
 ## Theming
 
 Dark mode is the recommended default. Add the `dark` class to your root element,
