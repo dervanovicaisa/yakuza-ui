@@ -27,8 +27,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: npm run build-storybook -- --output-dir storybook-static
       - run: npm run build
+      - run: npm run build-storybook -- --output-dir storybook-static
       - run: npm run example:build
       - run: mkdir -p storybook-static/examples/dashboard
       - run: cp -R examples/dashboard/dist/. storybook-static/examples/dashboard/
