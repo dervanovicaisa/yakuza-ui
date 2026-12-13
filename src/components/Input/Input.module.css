@@ -90,8 +90,10 @@
 }
 
 .multiline {
-  height: 150px;
+  height: auto;
+  min-height: calc(var(--yk-height-md) * 2);
   padding-block: var(--yk-space-3);
+  line-height: 20px;
   resize: vertical;
 }
 

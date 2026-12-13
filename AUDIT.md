@@ -16,5 +16,5 @@ reusable component library.
 - The app stylesheet referenced Material Icons through a placeholder external
   font URL.
 
-Before publishing, the owner must verify the original design/challenge terms
-and confirm that this project may be redistributed as a public library.
+The owner has confirmed that the design was created in-house and may be
+redistributed as a public library.
