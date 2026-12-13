@@ -12,6 +12,9 @@
 /build
 /dist
 /storybook-static
+/examples/dashboard/dist
+/examples/dashboard/node_modules
+*.tsbuildinfo
 
 # misc
 .DS_Store
