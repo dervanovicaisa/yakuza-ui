@@ -40,3 +40,12 @@ redistributed as a public library.
 | JavaScript `Button` props | Typed `ButtonProps` with native button attributes |
 | JavaScript `Input` props | Typed `InputProps` with native input or textarea attributes |
 | `label` as the only Button content | `children`; `label` remains deprecated |
+
+## Phase 7 release findings
+
+- `npm run check` covers linting, 10 component tests, and library build.
+- Storybook builds from React + Vite and includes the accessibility addon.
+- `npm pack --dry-run` produces 16 package files without Storybook sources.
+- A clean React smoke project successfully installed and built the package.
+- Remaining publication steps require GitHub push, GitHub Pages activation,
+  and an owner-approved `npm publish`.
