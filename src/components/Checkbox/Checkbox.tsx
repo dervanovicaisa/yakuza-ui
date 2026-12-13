@@ -17,7 +17,7 @@ const Checkbox = forwardRef<HTMLButtonElement, CheckboxProps>(
             aria-hidden="true"
           >
             <path
-              d="M3.5 8.2 6.7 11.4 12.5 4.8"
+              d="M4 8 6.5 10.5 12 5"
               stroke="currentColor"
               strokeWidth="2"
               strokeLinecap="round"
