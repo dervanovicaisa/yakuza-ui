@@ -13,7 +13,8 @@ reusable component library.
   asserted that the default “learn React” link existed.
 - The sidebar displayed the Devchallanges.io brand and used loose equality.
 - `App` passed the unsupported `exact` prop to a React Router v6 `Route`.
-- The app stylesheet referenced Material Icons hosted at `example.com`.
+- The app stylesheet referenced Material Icons through a placeholder external
+  font URL.
 
 Before publishing, the owner must verify the original design/challenge terms
 and confirm that this project may be redistributed as a public library.

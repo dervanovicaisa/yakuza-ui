@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
-import "../../style/button.scss";
+import clsx from "clsx";
+import styles from "./Button.module.css";
 
 export interface ButtonProps {
   className?: string;
@@ -13,6 +14,25 @@ export interface ButtonProps {
   label?: ReactNode;
 }
 
+const variantClasses: Record<string, string> = {
+  default: styles.default,
+  primary: styles.default,
+  solid: styles.default,
+  secondary: styles.secondary,
+  outline: styles.outline,
+  ghost: styles.ghost,
+  text: styles.ghost,
+  destructive: styles.destructive,
+  danger: styles.destructive,
+  link: styles.link,
+};
+
+const sizeClasses: Record<string, string> = {
+  sm: styles.sizeSm,
+  md: styles.sizeMd,
+  lg: styles.sizeLg,
+};
+
 function Button({
   className,
   variant,
@@ -24,42 +44,25 @@ function Button({
   color,
   label,
 }: ButtonProps) {
-  let classList = " ";
-
-  if (className !== undefined) {
-    classList += className;
-  } else {
-    classList += " ";
-  }
-  if (size !== undefined) {
-    classList += size;
-  } else {
-    classList += " ";
-  }
-  if (color !== undefined) {
-    classList += color;
-  } else {
-    classList += " ";
-  }
-  if (disableShadow !== undefined && disableShadow === true) {
-    classList += "disableShadow";
-  } else {
-    classList += " ";
-  }
-  if (variant !== undefined) {
-    classList += variant;
-  } else {
-    classList += " ";
-  }
+  const resolvedVariant =
+    variant === "outline" || variant === "text"
+      ? variantClasses[variant]
+      : variantClasses[color ?? variant ?? "default"];
+  const classes = clsx(
+    styles.root,
+    sizeClasses[size ?? "md"],
+    resolvedVariant,
+    className
+  );
 
   return (
-    <button className={`btn text-label ${classList}`} disabled={disabled}>
+    <button className={classes} disabled={disabled}>
       {startIcon !== undefined ? (
-        <span className="material-icons">{startIcon}</span>
+        <span className={styles.icon} aria-hidden="true">{startIcon}</span>
       ) : null}
       {label}
       {endIcon !== undefined ? (
-        <span className="material-icons">{endIcon}</span>
+        <span className={styles.icon} aria-hidden="true">{endIcon}</span>
       ) : null}
     </button>
   );

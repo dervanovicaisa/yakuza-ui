@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="172" height="40" viewBox="0 0 172 40" fill="none">
+  <rect x="0.5" y="0.5" width="39" height="39" rx="9" fill="#C3243B"/>
+  <path d="M12 12L20 20L28 12M20 20V29" stroke="#FAFAFA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="50" y="27" fill="#09090B" font-family="Geist, Inter, system-ui, sans-serif" font-size="21" font-weight="600" letter-spacing="-0.6">yakuza</text>
+  <text x="122" y="27" fill="#71717A" font-family="Geist, Inter, system-ui, sans-serif" font-size="21" font-weight="500" letter-spacing="-0.6">/ui</text>
+</svg>

@@ -1,0 +1,133 @@
+.root {
+  display: flex;
+  width: fit-content;
+  max-width: 100%;
+  flex-direction: column;
+  gap: var(--yk-space-2);
+  font-family: var(--yk-font-sans);
+}
+
+.controlWrap {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+}
+
+.fixedWidth {
+  width: 200px;
+  max-width: 100%;
+}
+
+.control {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  min-width: 0;
+  height: var(--yk-height-md);
+  padding: 0 var(--yk-space-3);
+  border: 1px solid hsl(var(--input));
+  border-radius: var(--radius-md);
+  background-color: transparent;
+  color: hsl(var(--foreground));
+  font-family: var(--yk-font-sans);
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  line-height: 20px;
+  transition:
+    border-color 150ms ease,
+    box-shadow 150ms ease;
+}
+
+.control::placeholder {
+  color: hsl(var(--muted-foreground));
+}
+
+.control:focus-visible {
+  border-color: hsl(var(--ring));
+  box-shadow:
+    0 0 0 2px hsl(var(--background)),
+    0 0 0 4px hsl(var(--ring));
+}
+
+.control:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.error {
+  border-color: hsl(var(--destructive));
+}
+
+.error:focus-visible {
+  border-color: hsl(var(--destructive));
+  box-shadow:
+    0 0 0 2px hsl(var(--background)),
+    0 0 0 4px hsl(var(--destructive));
+}
+
+.sizeSm {
+  height: var(--yk-height-sm);
+}
+
+.sizeMd {
+  height: var(--yk-height-md);
+}
+
+.sizeLg {
+  height: var(--yk-height-lg);
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.multiline {
+  height: 150px;
+  padding-block: var(--yk-space-3);
+  resize: vertical;
+}
+
+.withStartIcon {
+  padding-inline-start: calc(
+    var(--yk-space-3) + var(--yk-space-6) + var(--yk-space-2)
+  );
+}
+
+.withEndIcon {
+  padding-inline-end: calc(
+    var(--yk-space-3) + var(--yk-space-6) + var(--yk-space-2)
+  );
+}
+
+.startIcon,
+.endIcon {
+  position: absolute;
+  top: 50%;
+  display: inline-flex;
+  width: var(--yk-space-6);
+  height: var(--yk-space-6);
+  align-items: center;
+  justify-content: center;
+  color: hsl(var(--muted-foreground));
+  transform: translateY(-50%);
+}
+
+.startIcon {
+  inset-inline-start: var(--yk-space-3);
+}
+
+.endIcon {
+  inset-inline-end: var(--yk-space-3);
+}
+
+.helperText {
+  color: hsl(var(--muted-foreground));
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.helperTextError {
+  color: hsl(var(--destructive-text));
+}

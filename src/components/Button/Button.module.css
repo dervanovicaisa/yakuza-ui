@@ -1,0 +1,114 @@
+.root {
+  display: inline-flex;
+  min-width: 64px;
+  height: var(--yk-height-md);
+  align-items: center;
+  justify-content: center;
+  gap: var(--yk-space-2);
+  padding: 0 var(--yk-space-4);
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  background-color: transparent;
+  color: hsl(var(--foreground));
+  cursor: pointer;
+  font-family: var(--yk-font-sans);
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1;
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease,
+    color 150ms ease,
+    filter 150ms ease;
+}
+
+.root:focus-visible {
+  box-shadow:
+    0 0 0 2px hsl(var(--background)),
+    0 0 0 4px hsl(var(--ring));
+}
+
+.root:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.sizeSm {
+  height: var(--yk-height-sm);
+  padding-inline: var(--yk-space-3);
+}
+
+.sizeMd {
+  height: var(--yk-height-md);
+}
+
+.sizeLg {
+  height: var(--yk-height-lg);
+  padding-inline: var(--yk-space-6);
+}
+
+.default {
+  background-color: hsl(var(--primary));
+  color: hsl(var(--primary-foreground));
+}
+
+.default:hover:not(:disabled),
+.destructive:hover:not(:disabled) {
+  filter: brightness(0.9);
+}
+
+.secondary {
+  background-color: hsl(var(--secondary));
+  color: hsl(var(--secondary-foreground));
+}
+
+.secondary:hover:not(:disabled) {
+  filter: brightness(0.92);
+}
+
+.outline {
+  border-color: hsl(var(--input));
+  background-color: transparent;
+}
+
+.outline:hover:not(:disabled),
+.ghost:hover:not(:disabled) {
+  background-color: hsl(var(--accent));
+  color: hsl(var(--accent-foreground));
+}
+
+.ghost {
+  background-color: transparent;
+}
+
+.destructive {
+  background-color: hsl(var(--destructive));
+  color: hsl(var(--destructive-foreground));
+}
+
+.link {
+  height: auto;
+  min-width: 0;
+  padding: 0;
+  background-color: transparent;
+  color: hsl(var(--primary-text));
+  text-underline-offset: 4px;
+}
+
+.link:hover:not(:disabled) {
+  text-decoration: underline;
+}
+
+.fullWidth {
+  display: flex;
+  width: 100%;
+}
+
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}

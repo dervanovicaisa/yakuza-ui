@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
-import "../../style/input.scss";
+import clsx from "clsx";
+import styles from "./Input.module.css";
 
 export interface InputProps {
   error?: boolean;
@@ -26,60 +27,56 @@ function Input({
   multline,
   row,
 }: InputProps) {
-  let classes = "";
-  if (error !== undefined) {
-    classes += " error";
-  }
-  if (disabled !== undefined) {
-    classes += " disabled";
-  }
-  if (helperText !== undefined) {
-    classes += " helperText";
-  }
-  if (startIcon !== undefined) {
-    classes += " startIcom";
-  }
-  if (endIcon !== undefined) {
-    classes += " endIcon";
-  }
-  if (size !== undefined) {
-    classes += size;
-  }
-  if (fullwidth !== undefined) {
-    classes += " fullwidth";
-  }
-  if (multline !== undefined) {
-    classes += " multline";
-  }
-  if (row !== undefined) {
-    classes += row;
-  }
+  const classes = clsx(
+    styles.control,
+    error && styles.error,
+    size && styles[`size${size.charAt(0).toUpperCase()}${size.slice(1)}`],
+    fullwidth && styles.fullWidth,
+    multline && styles.multiline,
+    startIcon && styles.withStartIcon,
+    endIcon && styles.withEndIcon
+  );
 
   return (
-    <div className="styled-div">
-      {row && multline ? (
-        <textarea rows={Number(row)} placeholder="Placeholder" />
-      ) : (
-        <input
-          placeholder="Placeholder"
-          defaultValue={value}
-          className={classes}
-          disabled={disabled}
-        />
+    <div
+      className={clsx(
+        styles.root,
+        fullwidth ? styles.fullWidth : styles.fixedWidth
       )}
-      {startIcon ? (
-        <span className="material-icons startIcon">{startIcon}</span>
-      ) : endIcon ? (
-        <span className="material-icons endIcon">{endIcon}</span>
-      ) : null}
+    >
+      <div className={styles.controlWrap}>
+        {row && multline ? (
+          <textarea
+            rows={Number(row)}
+            placeholder="Placeholder"
+            className={classes}
+            disabled={disabled}
+          />
+        ) : (
+          <input
+            placeholder="Placeholder"
+            defaultValue={value}
+            className={classes}
+            disabled={disabled}
+          />
+        )}
+        {startIcon ? (
+          <span className={styles.startIcon} aria-hidden="true">
+            {startIcon}
+          </span>
+        ) : null}
+        {endIcon ? (
+          <span className={styles.endIcon} aria-hidden="true">
+            {endIcon}
+          </span>
+        ) : null}
+      </div>
       {helperText && (
-        <label
-          className={
-            helperText && error ? "label text-danger" : "label text-muted"
-          }
+        <span
+          className={clsx(styles.helperText, error && styles.helperTextError)}
         >
           {helperText}
-        </label>
+        </span>
       )}
     </div>
   );
