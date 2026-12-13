@@ -1,8 +1,7 @@
-import { render, screen } from '@testing-library/react';
-import App from './App';
+import { render, screen } from "@testing-library/react";
+import Button from "./components/Button";
 
-test('renders learn react link', () => {
-  render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+test("renders a button label", () => {
+  render(<Button label="Test button" />);
+  expect(screen.getByRole("button", { name: "Test button" })).toBeInTheDocument();
 });

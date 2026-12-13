@@ -10,7 +10,7 @@ function SideMenu({ className }) {
       <div className="container">
         <div className="header logo padding-auto text-center">
           <b>
-            <span className="text-orange">Dev</span>challanges.io
+            Components
           </b>
         </div>
         <div className="links">
@@ -18,7 +18,7 @@ function SideMenu({ className }) {
             <li onClick={() => setActive("colors")}>
               <b
                 className={`bg-whitesmoke-hovered text-muted cursor-pointer br-5px font-style-paragraph ${
-                  active == "colors" ? "active" : ""
+                  active === "colors" ? "active" : ""
                 }`}
               >
                 Colors
@@ -27,7 +27,7 @@ function SideMenu({ className }) {
             <li onClick={() => setActive("typography")}>
               <b
                 className={`bg-whitesmoke-hovered text-muted cursor-pointer br-5px font-style-paragraph ${
-                  active == "typography" ? "active" : ""
+                  active === "typography" ? "active" : ""
                 }`}
               >
                 Typography
@@ -36,7 +36,7 @@ function SideMenu({ className }) {
             <li onClick={() => setActive("space")}>
               <b
                 className={`bg-whitesmoke-hovered text-muted cursor-pointer br-5px font-style-paragraph ${
-                  active == "space" ? "active" : ""
+                  active === "space" ? "active" : ""
                 }`}
               >
                 Space
@@ -46,7 +46,7 @@ function SideMenu({ className }) {
               <Link to="/button">
                 <b
                   className={`bg-whitesmoke-hovered text-muted cursor-pointer br-5px font-style-paragraph ${
-                    active == "buttons" ? "active" : ""
+                    active === "buttons" ? "active" : ""
                   }`}
                 >
                   Buttons
@@ -57,7 +57,7 @@ function SideMenu({ className }) {
               <Link to="/input">
                 <b
                   className={`bg-whitesmoke-hovered text-muted cursor-pointer br-5px font-style-paragraph ${
-                    active == "inputs" ? "active" : ""
+                    active === "inputs" ? "active" : ""
                   }`}
                 >
                   Inputs
@@ -67,7 +67,7 @@ function SideMenu({ className }) {
             <li onClick={() => setActive("grids")}>
               <b
                 className={`bg-whitesmoke-hovered text-muted cursor-pointer br-5px font-style-paragraph ${
-                  active == "grids" ? "active" : ""
+                  active === "grids" ? "active" : ""
                 }`}
               >
                 Grids
