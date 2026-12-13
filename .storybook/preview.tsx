@@ -12,7 +12,7 @@ const preview: Preview = {
     theme: {
       name: "Theme",
       description: "Yakuza UI theme",
-      defaultValue: "dark",
+      defaultValue: "light",
       toolbar: {
         icon: "circlehollow",
         items: ["dark", "light"],
@@ -22,7 +22,7 @@ const preview: Preview = {
   },
   decorators: [
     (Story, context) => {
-      const theme = context.globals.theme ?? "dark";
+      const theme = context.globals.theme ?? "light";
       return (
         <div
           className={theme}

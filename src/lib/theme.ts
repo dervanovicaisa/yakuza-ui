@@ -14,7 +14,7 @@ export function getSystemTheme(): Theme {
 
 export function getStoredTheme(): Theme {
   const stored = localStorage.getItem("yk-theme");
-  return stored === "light" || stored === "dark" ? stored : getSystemTheme();
+  return stored === "light" || stored === "dark" ? stored : "light";
 }
 
 export function initTheme(theme?: Theme) {

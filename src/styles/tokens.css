@@ -1,4 +1,6 @@
-:root {
+:root,
+.light,
+[data-theme="light"] {
   color-scheme: light;
   --background: 0 0% 100%;
   --foreground: 240 10% 4%;

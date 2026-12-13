@@ -62,11 +62,11 @@ product usage.
 
 ## Theming
 
-Dark mode is the recommended default. Add the `dark` class to your root element,
-or use `data-theme="dark"`:
+Light mode is the default. Add the `light` class to your root element,
+or use `data-theme="light"`:
 
 ```html
-<html class="dark">
+<html class="light">
 ```
 
 To copy the tokens into an app's `globals.css`, use the `:root` light variables
@@ -82,9 +82,7 @@ Use the theme helpers or add this small head script to avoid a theme flash:
     const theme =
       saved === "light" || saved === "dark"
         ? saved
-        : matchMedia("(prefers-color-scheme: dark)").matches
-          ? "dark"
-          : "light";
+        : "light";
     document.documentElement.classList.toggle("dark", theme === "dark");
     document.documentElement.dataset.theme = theme;
   })();
